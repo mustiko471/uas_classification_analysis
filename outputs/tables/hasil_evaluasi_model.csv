@@ -1,0 +1,5 @@
+Model,Accuracy,Precision_Malignant,Recall_Malignant,F1_Malignant,ROC_AUC,CV_F1_Mean,CV_F1_Std,TP_Malignant,FN_Malignant,FP_Malignant,TN_Benign
+Support Vector Machine,0.9825,0.9762,0.9762,0.9762,0.9954,0.965,0.0165,41,1,1,71
+Logistic Regression,0.9737,0.9756,0.9524,0.9639,0.9954,0.962,0.0176,40,2,1,71
+Random Forest,0.9649,1.0,0.9048,0.95,0.997,0.9476,0.0128,38,4,0,72
+K-Nearest Neighbor,0.9561,0.9744,0.9048,0.9383,0.9823,0.9487,0.0255,38,4,1,71

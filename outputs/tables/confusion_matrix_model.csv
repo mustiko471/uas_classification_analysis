@@ -1,0 +1,5 @@
+Model,Actual_Malignant_Pred_Malignant,Actual_Malignant_Pred_Benign,Actual_Benign_Pred_Malignant,Actual_Benign_Pred_Benign
+Logistic Regression,40,2,1,71
+K-Nearest Neighbor,38,4,1,71
+Support Vector Machine,41,1,1,71
+Random Forest,38,4,0,72
